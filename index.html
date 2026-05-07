@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Serif:wght@400;500;600;700&family=Space+Grotesk:wght@500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            tertiary: '#c8c6c5',
+            'surface-tint': '#ffb4ac',
+            'surface-bright': '#3a3939',
+            'on-primary': '#690006',
+            'primary-fixed': '#ffdad6',
+            'inverse-on-surface': '#313030',
+            'inverse-primary': '#c00015',
+            'on-tertiary-container': '#fdfaf9',
+            'on-background': '#e5e2e1',
+            'surface-container-highest': '#353534',
+            'error-container': '#93000a',
+            'on-tertiary-fixed-variant': '#474746',
+            'on-primary-container': '#fff9f8',
+            'on-secondary-container': '#bcbbc5',
+            'tertiary-fixed': '#e5e2e1',
+            'on-surface': '#e5e2e1',
+            outline: '#ae8883',
+            'on-tertiary-fixed': '#1c1b1b',
+            'on-primary-fixed-variant': '#93000d',
+            surface: '#131313',
+            'surface-dim': '#131313',
+            'surface-container-high': '#2a2a2a',
+            'on-error-container': '#ffdad6',
+            secondary: '#c6c5cf',
+            'on-surface-variant': '#e7bdb8',
+            'secondary-fixed': '#e3e1ec',
+            primary: '#ffb4ac',
+            'on-primary-fixed': '#410002',
+            'primary-fixed-dim': '#ffb4ac',
+            'secondary-container': '#4a4b53',
+            'surface-container-low': '#1c1b1b',
+            'surface-container-lowest': '#0e0e0e',
+            background: '#131313',
+            'primary-container': '#e31b23',
+            'outline-variant': '#5d3f3c',
+            'inverse-surface': '#e5e2e1',
+            'on-tertiary': '#313030',
+            'tertiary-fixed-dim': '#c8c6c5',
+            error: '#ffb4ab',
+            'secondary-fixed-dim': '#c6c5cf',
+            'surface-container': '#201f1f',
+            'surface-variant': '#353534',
+            'on-error': '#690005',
+            'on-secondary-fixed-variant': '#46464e',
+            'tertiary-container': '#747373',
+            'on-secondary': '#2f3038',
+            'on-secondary-fixed': '#1a1b22'
+          },
+          borderRadius: {
+            DEFAULT: '0.25rem',
+            lg: '0.5rem',
+            xl: '0.75rem',
+            full: '9999px'
+          },
+          spacing: {
+            unit: '8px',
+            gutter: '24px',
+            'section-gap': '128px',
+            'container-max': '1440px',
+            'margin-edge': '64px'
+          },
+          fontFamily: {
+            'headline-md': ['Noto Serif'],
+            'display-xl': ['Noto Serif'],
+            'ui-label': ['Space Grotesk'],
+            'body-md': ['Inter'],
+            'headline-lg': ['Noto Serif'],
+            'body-lg': ['Inter'],
+            'stats-number': ['Space Grotesk']
+          },
+          fontSize: {
+            'headline-md': ['32px', { lineHeight: '1.3', letterSpacing: '0em', fontWeight: '500' }],
+            'display-xl': ['72px', { lineHeight: '1.1', letterSpacing: '-0.02em', fontWeight: '700' }],
+            'ui-label': ['12px', { lineHeight: '1', letterSpacing: '0.15em', fontWeight: '500' }],
+            'body-md': ['16px', { lineHeight: '1.6', letterSpacing: '0.01em', fontWeight: '400' }],
+            'headline-lg': ['48px', { lineHeight: '1.2', letterSpacing: '-0.01em', fontWeight: '600' }],
+            'body-lg': ['18px', { lineHeight: '1.6', letterSpacing: '0.01em', fontWeight: '400' }],
+            'stats-number': ['24px', { lineHeight: '1', letterSpacing: '-0.02em', fontWeight: '600' }]
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+  </style>
+</head>
+<body class="bg-background text-on-surface antialiased selection:bg-primary-container selection:text-on-primary-container">
+
+<nav class="fixed top-0 left-0 right-0 z-50 bg-surface/10 backdrop-blur-xl border-b border-outline-variant/20">
+  <div class="max-w-container-max mx-auto px-margin-edge h-20 flex items-center justify-between gap-6">
+    <a href="gym-downtown-srinagar.html" class="font-display-xl text-stats-number text-primary-container uppercase tracking-tighter">THE GYM DOWNTOWN</a>
+    <div class="hidden xl:flex items-center gap-8 text-on-surface-variant font-ui-label text-ui-label uppercase tracking-widest">
+      <a href="gym-downtown-srinagar.html" class="hover:text-primary transition">Home</a>
+      <a href="about.html" class="hover:text-primary transition">About</a>
+      <a href="training.html" class="hover:text-primary transition">Training</a>
+      <a href="pricing.html" class="hover:text-primary transition">Pricing</a>
+      <a href="coaches.html" class="hover:text-primary transition">Coaches</a>
+      <a href="gallery.html" class="hover:text-primary transition">Gallery</a>
+      <a href="reviews.html" class="hover:text-primary transition">Reviews</a>
+      <a href="location.html" class="hover:text-primary transition">Location</a>
+    </div>
+    <a href="pricing.html" class="hidden xl:inline-flex items-center justify-center rounded-none bg-primary-container text-on-primary-container px-6 py-3 font-ui-label uppercase tracking-widest hover:bg-primary-fixed transition">Join Now</a>
+  </div>
+</nav>
+<main class="pt-28">
+  <section class="relative min-h-[720px] overflow-hidden">
+    <div class="absolute inset-0 bg-[linear-gradient(135deg,_rgba(227,27,35,0.18),_transparent_25%)]"></div>
+    <div class="absolute inset-0">
+      <img src="make_a_cinematic_photo_of_202605071535.jpeg" alt="Landing" class="w-full h-full object-cover opacity-85" />
+      <div class="absolute inset-0 bg-gradient-to-t from-background via-background/95 to-transparent"></div>
+    </div>
+    <div class="relative z-10 max-w-container-max mx-auto px-margin-edge py-32 text-on-surface">
+      <h1 class="font-display-xl text-display-xl max-w-3xl">Welcome to <span class="text-primary-container">The Gym Downtown</span></h1>
+      <p class="mt-6 max-w-2xl font-body-lg text-body-lg text-tertiary">Your premium Srinagar fitness destination. Select a page below to explore our facilities, training, membership, and location.</p>
+      <div class="mt-12 flex flex-wrap gap-4">
+        <a href="gym-downtown-srinagar.html" class="inline-flex items-center justify-center rounded-none bg-primary-container text-on-primary-container px-8 py-4 font-ui-label uppercase tracking-widest hover:bg-primary-fixed transition">Open Homepage</a>
+        <a href="about.html" class="inline-flex items-center justify-center rounded-none border border-outline text-on-surface px-8 py-4 font-ui-label uppercase tracking-widest hover:border-primary-container hover:text-primary transition">Visit About</a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="bg-surface-container-lowest w-full py-section-gap border-t border-outline-variant/30 mt-20">
+  <div class="max-w-container-max mx-auto px-margin-edge grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter">
+    <div class="lg:col-span-2 space-y-6">
+      <div class="font-display-xl text-stats-number text-primary-container uppercase tracking-tighter">THE GYM DOWNTOWN SRINAGAR</div>
+      <p class="font-body-md text-body-md text-on-surface-variant max-w-sm">© 2025 THE GYM DOWNTOWN SRINAGAR. AN ELITE FITNESS SPACE IN KHANYAR.</p>
+    </div>
+    <div class="space-y-4">
+      <h5 class="font-ui-label text-ui-label uppercase tracking-widest mb-6">Legal</h5>
+      <a class="block font-body-md text-body-md text-on-tertiary-fixed-variant hover:text-on-surface hover:text-primary transition-colors" href="#">Privacy Policy</a>
+      <a class="block font-body-md text-body-md text-on-tertiary-fixed-variant hover:text-on-surface hover:text-primary transition-colors" href="#">Terms of Service</a>
+    </div>
+    <div class="space-y-4">
+      <h5 class="font-ui-label text-ui-label uppercase tracking-widest mb-6">Connect</h5>
+      <a class="block font-body-md text-body-md text-on-tertiary-fixed-variant hover:text-on-surface hover:text-primary transition-colors" href="#">Press</a>
+      <a class="block font-body-md text-body-md text-on-tertiary-fixed-variant hover:text-on-surface hover:text-primary transition-colors" href="#">Contact Us</a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
